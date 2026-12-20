@@ -3,7 +3,7 @@
   'use strict';
   const entry = document.currentScript;
   const key = entry.dataset.film;
-  const sizes = {"beginning":[3840,2160,"avc1"],"five-senses":[2560,1440,"hvc1"],"forum-warmup":[2560,1440,"hvc1"],"happiness":[2560,1440,"hvc1"],"photo-essay":[2174,1440,"hvc1"],"snow-night":[2560,1440,"avc1"]};
+  const sizes = {"beginning":[3840,2160,"avc1"],"buxinming":[3386,1440,"avc1"],"campus-opening":[2560,1440,"hvc1"],"choice":[3840,2160,"avc1"],"five-senses":[2560,1440,"hvc1"],"forum-warmup":[2560,1440,"hvc1"],"happiness":[2560,1440,"hvc1"],"photo-essay":[2174,1440,"hvc1"],"snow-night":[2560,1440,"avc1"],"water-dance":[7680,2502,"hvc1"],"xianghai":[3840,2160,"avc1"]};
   if (!Object.hasOwn(sizes,key)) return;
   const [width,height,codec] = sizes[key];
   const href = 'https://github.com/yetglb77-design/portfolio/releases/download/screening-v1/' + key + '.mp4';
