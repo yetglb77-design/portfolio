@@ -1,0 +1,9 @@
+Bamou Bamboo Ink — version 1.0
+Original display lettering created for the Bamboo Cafe homepage. Its slender
+brush lines and angular lifts draw on the visual principles of traditional
+瘦金书. No third-party font outlines or font software were used. This file may
+be redistributed as part of the Bamboo Cafe project.
+
+Glyphs: 全 区 咖 啡 景 林 竹 街 近 馆
+Copy supported: 竹景咖啡 / 竹林街区 / 街区全景 / 咖啡馆近景
+Fallback covers other characters.

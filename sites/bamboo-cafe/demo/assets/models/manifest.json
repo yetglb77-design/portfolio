@@ -1,0 +1,159 @@
+{
+  "assets": {
+    "record": {
+      "name": "唱片机与唱片架",
+      "description": "转一转，看看唱臂、转盘与三张唱片。",
+      "node": "asset_record"
+    },
+    "espresso": {
+      "name": "双头意式咖啡机",
+      "description": "压力表、蒸汽棒与双头萃取结构。",
+      "node": "asset_espresso"
+    },
+    "grinder": {
+      "name": "磨豆机",
+      "description": "看看豆仓、刻度环与接粉杯。",
+      "node": "asset_grinder"
+    },
+    "pour": {
+      "name": "V60 手冲组",
+      "description": "滤杯、分享壶和电子秤。",
+      "node": "asset_pour"
+    },
+    "kettle": {
+      "name": "细嘴手冲壶",
+      "description": "细长壶嘴让注水更容易控制。",
+      "node": "asset_kettle"
+    },
+    "press": {
+      "name": "法压壶",
+      "description": "金属滤网与浸泡式冲煮。",
+      "node": "asset_press"
+    },
+    "cold": {
+      "name": "冷萃瓶",
+      "description": "冷水浸泡，慢慢等待。",
+      "node": "asset_cold"
+    },
+    "moka": {
+      "name": "八角摩卡壶",
+      "description": "上下壶、手柄与壶嘴。",
+      "node": "asset_moka"
+    },
+    "aero": {
+      "name": "爱乐压",
+      "description": "浸泡、过滤与均匀下压。",
+      "node": "asset_aero"
+    },
+    "pitcher": {
+      "name": "拉花奶缸",
+      "description": "看看缸嘴与把手的结构。",
+      "node": "asset_pitcher"
+    },
+    "board": {
+      "name": "学习告示板",
+      "description": "配方、练习、图鉴与手账都在这里。",
+      "node": "asset_board"
+    },
+    "counter": {
+      "name": "木质吧台",
+      "description": "木格栅、抽屉和石材台面。",
+      "node": "asset_counter"
+    },
+    "origin_shelf": {
+      "name": "产地豆子架",
+      "description": "八支豆子，各有自己的风景。",
+      "node": "asset_origin_shelf"
+    },
+    "tools_shelf": {
+      "name": "器具架",
+      "description": "支架与木质层板。",
+      "node": "asset_tools_shelf"
+    },
+    "wall": {
+      "name": "店内墙面",
+      "description": "米白墙面与木色器具的搭配。",
+      "node": "asset_wall"
+    },
+    "floor": {
+      "name": "木地板",
+      "description": "独立木板铺成的店内地台。",
+      "node": "asset_floor"
+    },
+    "cake_0": {
+      "name": "莓果小蛋糕",
+      "description": "奶油、夹心与三颗小莓果。",
+      "node": "asset_cake_0"
+    },
+    "cake_1": {
+      "name": "焦糖小蛋糕",
+      "description": "在咖啡旁留一点甜。",
+      "node": "asset_cake_1"
+    },
+    "lamp_0": {
+      "name": "左侧吊灯",
+      "description": "6000K 中性白光。",
+      "node": "asset_lamp_0"
+    },
+    "lamp_1": {
+      "name": "右侧吊灯",
+      "description": "6000K 中性白光。",
+      "node": "asset_lamp_1"
+    },
+    "bean_ethiopia": {
+      "name": "埃塞俄比亚",
+      "description": "点击看一眼产地的风景。",
+      "node": "asset_bean_ethiopia"
+    },
+    "bean_colombia": {
+      "name": "哥伦比亚",
+      "description": "点击看一眼产地的风景。",
+      "node": "asset_bean_colombia"
+    },
+    "bean_brazil": {
+      "name": "巴西",
+      "description": "点击看一眼产地的风景。",
+      "node": "asset_bean_brazil"
+    },
+    "bean_kenya": {
+      "name": "肯尼亚",
+      "description": "点击看一眼产地的风景。",
+      "node": "asset_bean_kenya"
+    },
+    "bean_guatemala": {
+      "name": "危地马拉",
+      "description": "点击看一眼产地的风景。",
+      "node": "asset_bean_guatemala"
+    },
+    "bean_mandheling": {
+      "name": "曼特宁",
+      "description": "点击看一眼产地的风景。",
+      "node": "asset_bean_mandheling"
+    },
+    "bean_yunnan": {
+      "name": "中国云南",
+      "description": "点击看一眼产地的风景。",
+      "node": "asset_bean_yunnan"
+    },
+    "bean_costarica": {
+      "name": "哥斯达黎加",
+      "description": "点击看一眼产地的风景。",
+      "node": "asset_bean_costarica"
+    },
+    "wallrecords": {
+      "name": "墙面唱片",
+      "description": "把喜欢的唱片留在墙上。",
+      "node": "asset_wallrecords"
+    }
+  },
+  "doorAnchor": [
+    1.55,
+    1.65,
+    2.54
+  ],
+  "doorPivot": "CTRL_WebDoor",
+  "sizes": {
+    "cafe": 6193436,
+    "interior": 3425876
+  }
+}
