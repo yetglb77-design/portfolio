@@ -642,7 +642,7 @@
   }
   function title() {
     const item = mode();
-    field("#kind", clips.length ? (clips.length > 1 ? pad(index + 1) + " / " + pad(clips.length) + "　" : "") + item.title : "幸福　/　" + "高清播放");
+    field("#kind", clips.length ? (clips.length > 1 ? pad(index + 1) + " / " + pad(clips.length) + "　" : "") + item.title : "幸福");
     seek.min = String(item.start);
     seek.max = String(item.end - 1);
     $("#openChapter").hidden = !!clips.length;

@@ -533,7 +533,7 @@ footer{background:linear-gradient(145deg,#282b2f,#17191c 90%);color:#f8f8f6;padd
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const sculptures=links.map(link=>{
     const img=new Image();img.alt='';img.loading='lazy';img.decoding='async';
-    img.src=link.dataset.art;
+    img.src=link.querySelector('img').src;
     img.addEventListener('error',()=>{img.src=link.querySelector('img').src},{once:true});
     art.append(img);return img;
   });
@@ -544,6 +544,7 @@ footer{background:linear-gradient(145deg,#282b2f,#17191c 90%);color:#f8f8f6;padd
     if(active>=0){links[active].removeAttribute('aria-current');sculptures[active].classList.remove('is-current')}
     active=next;
     const item=links[next], data=item.dataset;
+    if(!matchMedia('(max-width:700px)').matches && !navigator.connection?.saveData) sculptures[next].src=data.art;
     item.setAttribute('aria-current','true');sculptures[next].classList.add('is-current');
     poster.href=item.hash;poster.dataset.kind=data.section;art.dataset.folio=data.index;
     poster.querySelector('.poster-legend b').textContent=data.index;
