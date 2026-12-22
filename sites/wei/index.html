@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN" id="home">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>喂—— · 何波的草原动画短片</title>
+<meta name="description" content="夏天的内蒙古草原，一个六岁的男孩，追着一只不肯喝奶的小羊。何波的 AIGC 二维动画短片《喂——》，附原画、逐镜拉片和美术设定。">
+<meta name="theme-color" content="#f9f4e5"><meta property="og:image" content="media/cover.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23be3718' d='m20 0 20 20-20 20L0 20z'/%3E%3Ccircle cx='20' cy='20' r='7' fill='%23fcf8ea'/%3E%3C/svg%3E">
+<link rel="preload" href="media/leap.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="style.css"><script src="site.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="exit" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="enlarge" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4q0-2 2-.8l13 7.6q2 1.2 0 2.4L8 20.8Q6 22 6 20Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="step" viewBox="0 0 24 24"><path d="M4 5v14l11-7zM19 5v14"/></symbol>
+<symbol id="knot" viewBox="0 0 36 24"><path d="m2 12 10-10 10 10-10 10zM14 12 24 2l10 10-10 10z" stroke-width="3.5" stroke-linejoin="miter"/></symbol>
+<symbol id="pull" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></symbol>
+<symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4q0-1-2-1H5Q3 3 3 5v9q0 2 2 2"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+</defs></svg>
+<a class="skip" href="#film">跳到正片</a>
+<header class="nav" id="nav">
+ <a class="brand" href="#home" aria-label="何波 · 回到封面"><svg viewBox="0 0 69 34" width="60" height="32" aria-hidden="true"><g transform="matrix(1 0 -.19 1 6 1)" fill="currentColor" fill-rule="evenodd"><path d="M0 0H10V12H19V0H29V32H19V20H10V32H0Z"/><path d="M32 0H50Q61 0 61 8.5Q61 14 56 15.5Q62 17 62 23Q62 32 50 32H32ZM42 7V13H48Q51 13 51 10T48 7ZM42 19V25H48.5Q52 25 52 22T48.5 19Z"/></g></svg><b>何波</b></a>
+ <nav id="links" aria-label="作品导航"><a href="#home">封面</a><a href="#film">正片与拉片</a><a href="#art">美术设定</a><a href="#craft">创作手记</a></nav>
+ <a class="get" href="#contact">联系我 <svg class="ic" aria-hidden="true"><use href="#exit"/></svg></a>
+ <button class="toggle round" type="button" aria-expanded="false" aria-label="展开导航" aria-controls="links"><svg class="ic" aria-hidden="true"><use href="#menu"/></svg></button>
+</header>
+<main>
+<section class="hero" aria-label="喂——，短片封面">
+ <div class="scene" aria-hidden="true"><img src="media/leap.webp" alt="" fetchpriority="high" id="plate"><video muted playsinline loop id="motion" preload="none" disablepictureinpicture></video></div>
+ <div class="leaf">
+  <div class="front">
+   <p class="kind"><svg class="ic" aria-hidden="true"><use href="#knot"/></svg> AIGC 二维动画短片</p>
+   <h1><img src="media/mark.webp" alt="喂——" width="1500" height="635"></h1>
+   <p class="lead">一瓶奶，追了半个草原。</p>
+  <div class="hero-actions"><button class="watch raised" id="watch"><svg class="ic" aria-hidden="true"><use href="#play"/></svg> 观看正片 <span>00:43</span></button><a class="route-cta" href="#film"><svg class="ic" aria-hidden="true"><use href="#enlarge"/></svg> 镜头拉片</a></div>
+  </div>
+  <a class="route" href="#film" aria-label="向下浏览正片与拉片"><img src="media/path.webp" alt=""></a>
+ </div>
+ <div class="scenes" role="group" aria-label="切换封面镜头">
+  <button class="round glass" id="still" aria-label="暂停封面动画"><svg class="ic" aria-hidden="true"><use href="#pause"/></svg></button><button class="tile" aria-label="封面镜头 · 腾空一扑"><img src="media/leap-sm.webp" alt="" loading="lazy"></button><button class="tile" aria-label="封面镜头 · 追过草地"><img src="media/run-sm.webp" alt="" loading="lazy"></button><button class="tile" aria-label="封面镜头 · 绕蒙古包"><img src="media/circle-sm.webp" alt="" loading="lazy"></button><button class="tile" aria-label="封面镜头 · 倒看小羊"><img src="media/turn-sm.webp" alt="" loading="lazy"></button>
+ </div>
+</section>
+<section class="projection" id="film" aria-labelledby="film-title">
+ <div class="wrap">
+  <div class="section-head"><h2 id="film-title">正片与拉片</h2><span class="spec">3838 × 2160 <i></i> 30 fps <i></i> 00:43</span></div>
+  <div class="lab">
+   <div class="deck"><div id="berth"><video id="movie" playsinline controls preload="none" poster="media/opening.webp" src="https://github.com/yetglb77-design/portfolio/releases/download/screening-v1/wei.mp4" aria-label="喂—— 完整正片"></video></div>
+    <div class="tools"><button id="backframe" class="round" title="上一帧" aria-label="上一帧"><svg class="ic" aria-hidden="true"><use href="#step"/></svg></button><output id="time" aria-label="分、秒、帧">00:00:00</output><button id="forwardframe" class="round" title="下一帧" aria-label="下一帧"><svg class="ic" aria-hidden="true"><use href="#step"/></svg></button><button id="speed" aria-label="切换播放速度">1×</button><button id="theatre" class="plain"><svg class="ic" aria-hidden="true"><use href="#enlarge"/></svg><span>影院模式</span></button></div>
+   </div>
+   <aside class="analysis"><div class="cue"><span id="ordinal"></span><span id="tech"></span></div><h3 id="chapter"></h3><p id="description"></p>
+    <div class="chapter-buttons"><button id="prev" class="round" aria-label="上一个镜头"><svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button><button id="next" class="round" aria-label="下一个镜头"><svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button><button id="still-open" class="plain">放大剧照 <svg class="ic" aria-hidden="true"><use href="#zoom"/></svg></button></div>
+   </aside>
+  </div>
+  <div class="strip" aria-label="按镜头定位"><button aria-label="00:00 云下的蒙古包" title="云下的蒙古包"><img src="media/opening-sm.webp" alt="" loading="lazy"><span>00:00</span></button><button aria-label="00:01 接过奶瓶" title="接过奶瓶"><img src="media/bottle-sm.webp" alt="" loading="lazy"><span>00:01</span></button><button aria-label="00:04 蹑手蹑脚" title="蹑手蹑脚"><img src="media/foot-sm.webp" alt="" loading="lazy"><span>00:04</span></button><button aria-label="00:06 跑起来了" title="跑起来了"><img src="media/run-sm.webp" alt="" loading="lazy"><span>00:06</span></button><button aria-label="00:11 它还在嚼草" title="它还在嚼草"><img src="media/little-sm.webp" alt="" loading="lazy"><span>00:11</span></button><button aria-label="00:16 绕着屋顶跑" title="绕着屋顶跑"><img src="media/circle-sm.webp" alt="" loading="lazy"><span>00:16</span></button><button aria-label="00:19 一只耳朵" title="一只耳朵"><img src="media/peek-sm.webp" alt="" loading="lazy"><span>00:19</span></button><button aria-label="00:22 面对面" title="面对面"><img src="media/gate-sm.webp" alt="" loading="lazy"><span>00:22</span></button><button aria-label="00:25 从靴子之间" title="从靴子之间"><img src="media/turn-sm.webp" alt="" loading="lazy"><span>00:25</span></button><button aria-label="00:29 冲上草坡" title="冲上草坡"><img src="media/slope-sm.webp" alt="" loading="lazy"><span>00:29</span></button><button aria-label="00:31 差一点点" title="差一点点"><img src="media/leap-sm.webp" alt="" loading="lazy"><span>00:31</span></button><button aria-label="00:35 一头栽进草里" title="一头栽进草里"><img src="media/fall-sm.webp" alt="" loading="lazy"><span>00:35</span></button><button aria-label="00:38 追不动了" title="追不动了"><img src="media/quiet-sm.webp" alt="" loading="lazy"><span>00:38</span></button><button aria-label="00:40 小羊自己来了" title="小羊自己来了"><img src="media/feed-sm.webp" alt="" loading="lazy"><span>00:40</span></button></div>
+  <p class="load-fail" hidden>此浏览器无法播放视频。<a href="https://github.com/yetglb77-design/portfolio/releases/download/screening-v1/wei.mp4" download>保存正片</a></p>
+ </div>
+</section>
+<section class="paper art" id="art" aria-labelledby="art-title">
+ <div class="wrap">
+  <div class="section-head"><h2 id="art-title">美术设定</h2><button class="secondary raised" id="board">设定展板 <svg class="ic" aria-hidden="true"><use href="#enlarge"/></svg></button></div>
+  <div class="cast">
+   <div class="people" role="group" aria-label="查看角色设定"><button class="character"><img src="media/boy.webp" alt="" loading="lazy"><span>男孩</span></button><button class="character"><img src="media/father.webp" alt="" loading="lazy"><span>阿爸</span></button><button class="character"><img src="media/lamb.webp" alt="" loading="lazy"><span>小羊</span></button></div>
+   <div class="bio"><h3 id="bio-name"></h3><p id="bio-copy"></p><button class="text-link" id="portrait">查看定妆图 <svg class="ic" aria-hidden="true"><use href="#exit"/></svg></button></div>
+  </div>
+  <div class="compare" id="compare">
+   <div class="before-after"><img id="after" loading="lazy" alt="" src="media/reach.webp"><img id="before" loading="lazy" alt="" src="media/layout.webp"><span class="label a">设定原画</span><span class="label b">成片</span><span class="handle"><svg class="ic" aria-hidden="true"><use href="#pull"/></svg></span><input type="range" min="0" max="100" value="49" aria-label="拖动比较原画与成片" id="range"></div>
+   <div class="compare-text"><p class="kind"><svg class="ic" aria-hidden="true"><use href="#knot"/></svg> 原画与成片</p><h3 id="pair-name"></h3><p id="pair-copy"></p>
+    <div class="pair-buttons" role="group" aria-label="对照场景"><button aria-label="对照场景 · 腾空的一瞬"><img src="media/reach-sm.webp" alt="" loading="lazy"></button><button aria-label="对照场景 · 云下的蒙古包"><img src="media/opening-sm.webp" alt="" loading="lazy"></button><button aria-label="对照场景 · 起跳的草坡"><img src="media/slope-sm.webp" alt="" loading="lazy"></button></div>
+    <button class="text-link" id="pair-open">查看原画 <svg class="ic" aria-hidden="true"><use href="#zoom"/></svg></button>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="craft" id="craft" aria-labelledby="craft-title">
+ <div class="wrap"><div class="section-head"><h2 id="craft-title">创作手记</h2><button class="secondary raised" id="prompts">Midjourney 提示词 <svg class="ic" aria-hidden="true"><use href="#exit"/></svg></button></div>
+ <div class="journal">
+  <article><button data-still="1"><img src="media/bottle.webp" loading="lazy" alt="阿爸递来奶瓶的镜头"><svg class="ic" aria-hidden="true"><use href="#zoom"/></svg></button><h3>用颜色认出角色</h3><p>在 Midjourney 里做定妆时，我先确定男孩的朱红袍和金黄腰带，再给阿爸配一身靛蓝。镜头拉到屋顶上方，脸已经看不清了，草地上那一抹红还是他。</p></article>
+  <article><button data-still="6"><img src="media/peek.webp" loading="lazy" alt="毡墙后的一只耳朵"><svg class="ic" aria-hidden="true"><use href="#zoom"/></svg></button><h3>让空镜接住笑点</h3><p>写分镜时，我给绕圈和探头各留了三秒。前三秒里，红影和白影几乎连成一个圆。接下来的三秒，一面安静的白墙和一只黑耳朵，足够让观众猜到谁又扑空了。</p></article>
+  <article><button data-still="13"><img src="media/feed.webp" loading="lazy" alt="小羊凑过来喝奶"><svg class="ic" aria-hidden="true"><use href="#zoom"/></svg></button><h3>把最后几步留给小羊</h3><p>前面每一场戏都是男孩追着小羊跑。结尾我让他坐下来，手里还攥着那只奶瓶。小羊主动靠过来的瞬间，片名里那声追着喊的「喂——」，终于变成了喂奶的「喂」。</p></article>
+ </div></div>
+</section>
+</main>
+<footer id="contact" class="paper"><div class="wrap"><div class="end"><div><h2>联系何波</h2><p>数字媒体艺术与账号运营</p></div><address><div><span>手机 / 微信</span><a href="tel:15847935609">15847935609</a><button class="round" aria-label="复制微信号" id="copy"><svg class="ic" aria-hidden="true"><use href="#copy-icon"/></svg></button></div><div><span>邮箱</span><a href="mailto:2771466618@qq.com">2771466618@qq.com</a></div></address><a href="#home" class="round raised" aria-label="返回顶部"><svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></a></div></div></footer>
+<dialog id="cinema" aria-label="观看正片"><div class="modal-bar"><b>《喂——》</b><button class="round" data-close aria-label="关闭放映"><svg class="ic" aria-hidden="true"><use href="#cross"/></svg></button></div><div id="screen"></div></dialog>
+<dialog id="viewer" aria-label="大图浏览"><div class="modal-bar"><b id="caption"></b><button id="magnify" class="round" aria-label="放大图片"><svg class="ic" aria-hidden="true"><use href="#zoom"/></svg></button><a id="download" class="round" download aria-label="下载图片"><svg class="ic" aria-hidden="true"><use href="#save"/></svg></a><button class="round" data-close aria-label="关闭图片"><svg class="ic" aria-hidden="true"><use href="#cross"/></svg></button></div><div class="viewport"><img id="picture" alt=""></div><p class="original" hidden>展板标注 1 分 16 秒，最终成片约 43 秒。</p><div class="gallery-nav"><button class="round" id="prev-pic" aria-label="上一张"><svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button><span id="pic-count"></span><button class="round" id="next-pic" aria-label="下一张"><svg class="ic" aria-hidden="true"><use href="#arrow"/></svg></button></div></dialog>
+<dialog id="notes" class="paper" aria-labelledby="notes-title"><div class="modal-bar"><h3 id="notes-title">Midjourney 提示词</h3><button class="round" data-close aria-label="关闭提示词"><svg class="ic" aria-hidden="true"><use href="#cross"/></svg></button></div><div class="library"><nav aria-label="提示词目录"><button>01　男孩 · 单人定妆</button><button>02　小羊 · 单独定妆</button><button>03　父亲 · 单人定妆</button><button>04　奶瓶 · 追逐中始终看得清的道具</button><button>05　三视图 · 男孩和父亲分别使用</button><button>06　小羊 · 三视图</button><button>07　比例图 · 父亲、男孩和小羊</button><button>08　男孩 · 六个表情</button><button>09　男孩 · 四个追逐姿势</button><button>10　小羊 · 四个关键姿势</button><button>11　草原全景 · 开场</button><button>12　蒙古包 · 家门口</button><button>13　草丛低机位 · 偷偷靠近</button><button>14　横向追逐 · 长背景</button><button>15　蒙古包背面 · 左右探头</button><button>16　蒙古包俯视 · 绕圈跑</button><button>17　起伏的草浪 · 角色缩成两个小点的远景</button><button>18　陡坡起跳 · 强对角线</button><button>19　腾空瞬间 · 蓝天留白</button><button>20　背风草窝 · 结尾喂奶</button><button>21　合成试画 · 差一厘米</button><button>22　合成试画 · 小羊自己来喝奶</button></nav><div class="note"><select id="choose" aria-label="选择提示词"><option value="0">01　男孩 · 单人定妆</option><option value="1">02　小羊 · 单独定妆</option><option value="2">03　父亲 · 单人定妆</option><option value="3">04　奶瓶 · 追逐中始终看得清的道具</option><option value="4">05　三视图 · 男孩和父亲分别使用</option><option value="5">06　小羊 · 三视图</option><option value="6">07　比例图 · 父亲、男孩和小羊</option><option value="7">08　男孩 · 六个表情</option><option value="8">09　男孩 · 四个追逐姿势</option><option value="9">10　小羊 · 四个关键姿势</option><option value="10">11　草原全景 · 开场</option><option value="11">12　蒙古包 · 家门口</option><option value="12">13　草丛低机位 · 偷偷靠近</option><option value="13">14　横向追逐 · 长背景</option><option value="14">15　蒙古包背面 · 左右探头</option><option value="15">16　蒙古包俯视 · 绕圈跑</option><option value="16">17　起伏的草浪 · 角色缩成两个小点的远景</option><option value="17">18　陡坡起跳 · 强对角线</option><option value="18">19　腾空瞬间 · 蓝天留白</option><option value="19">20　背风草窝 · 结尾喂奶</option><option value="20">21　合成试画 · 差一厘米</option><option value="21">22　合成试画 · 小羊自己来喝奶</option></select><h4 id="prompt-title"></h4><p lang="en" id="prompt-text"></p><button class="text-link" id="copy-prompt">复制提示词 <svg class="ic" aria-hidden="true"><use href="#copy-icon"/></svg></button></div></div></dialog>
+<div class="notify" role="status"></div>
+</body></html>
